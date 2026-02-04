@@ -12,4 +12,4 @@ NODE_VERSION = "20"
 [[d1_databases]]
 binding = "DB"
 database_name = "one-jelly-db"
-database_id = "YOUR_DATABASE_ID"
+database_id = "c69bb620-8759-48c4-87ba-0bbc1b6604fa"
